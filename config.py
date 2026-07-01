@@ -1,6 +1,6 @@
 import os
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8993827606:AAHvKTIjoEPWXLM2G-2t-dzwf6Glojh0ZyM")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8915310679:AAEAO_ecBu12uz2LfLnu2PvoYEd4wH4TPlI")
 
 # Multiple admins support
 ADMIN_IDS: list[int] = [
